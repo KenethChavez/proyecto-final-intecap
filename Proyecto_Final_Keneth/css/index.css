@@ -1,0 +1,188 @@
+/* GENERAL */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f4f4f6;
+    margin: 0;
+    padding: 0;
+    color: #1c1c1e;
+}
+
+a {
+    text-decoration: none;
+    color: #0071e3;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* BOTÓN CARRITO */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #0071e3;
+    color: #fff;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    margin: 20px;
+}
+
+.btn:hover {
+    background-color: #005bb5;
+    transform: translateY(-2px);
+}
+
+/* BANNER PRINCIPAL */
+.banner {
+    background: linear-gradient(135deg, #ffffff 0%, #e5e5ea 100%);
+    border-radius: 16px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 80px 40px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.banner h1 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1c1c1e;
+}
+
+.banner p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #3c3c44;
+}
+
+.banner .btn {
+    font-size: 18px;
+}
+
+/* BUSCADOR */
+.search-box {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+}
+
+.search-box input[type="text"] {
+    flex: 1;
+    padding: 14px 16px;
+    border: 1px solid #d1d1d6;
+    border-radius: 12px 0 0 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 14px 20px;
+    background-color: #0071e3;
+    color: #fff;
+    border: none;
+    border-radius: 0 12px 12px 0;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.search-box button:hover {
+    background-color: #005bb5;
+}
+
+/* CATEGORÍAS */
+.categorias {
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align: center; /* Centrar título y contenido */
+}
+
+.categorias h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+/* Contenedor de categorías */
+.categorias .cat-container {
+    display: flex;              /* Flexbox para alinear horizontal */
+    justify-content: center;    /* Centrar horizontalmente */
+    flex-wrap: wrap;            /* Permite que baje a otra línea si la pantalla es pequeña */
+    gap: 20px;                  /* Espacio entre cuadros */
+}
+
+.cat-item {
+    background-color: #fff;
+    padding: 18px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    min-width: 120px;
+    text-align: center;
+}
+
+.cat-item a {
+    color: #0071e3;
+}
+
+.cat-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* SECCIONES DE PRODUCTOS */
+.titulo {
+    max-width: 1000px;
+    margin: 60px auto 20px auto;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center; /* Título centrado */
+}
+
+.productos-grid {
+    max-width: 1000px;
+    margin: 0 auto 60px auto;
+    display: flex; /* Cambié grid por flex para centrar */
+    flex-wrap: wrap;
+    justify-content: center; /* Centrar horizontalmente */
+    gap: 25px;
+}
+
+.prod {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+    width: 220px;
+}
+
+.prod:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.prod img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.prod h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #1c1c1e;
+}
+
+.prod .precio {
+    font-weight: 600;
+    font-size: 18px;
+    color: #0071e3;
+}
